@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+    <canvas id="canvas" style="position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999;"></canvas>
+    <!-- Buổi 1 -->
+    <header class="navbar">
+        <!-- Phần logo -->
+    <div id="logo">
+        <a href="#" class="logo">
+            <img src="images/logo.png" alt="logo Web" class="logo-img" width="50px"/>
+            <span class="logo-text">First For Future</span>
+        </a>
+    </div>
+    <!-- Phần menu các ngôn ngữ trong web -->
+    <div id="menu">
+<ul>
+    <li><a href="#">HTML</a></li>
+    <li><a href="#">CSS</a></li>
+    <li><a href="#">BOOTSTRAP</a></li>
+    <li><a href="#">JAVASCRIPT</a></li>
+    <li><a href="#">C++</a></li>
+</ul>
+    </div>
+   
+    <div class="nav-action">
+        <a href="https://onecompiler.com/" class="nav-link">Spaces</a>
+        <a href="https://leetcode.com/" class="nav-link">Practice</a>
+        <a href="signin.html" class="btn-signin">Sign In</a>
+      </div>
+    </header>
+    <section class="hero-section">
+        <!-- Phần nội dung tiêu đề chính của trang web, phía bên trái -->
+         <div class="hero-content">
+                <h1>LEARN TO CODE</h1>
+                <p>Chúng tôi sẽ giúp bạn nắm vững kiến thức nền tảng cho các ngôn ngữ lập trình tại trang web</p>
+                <div class="hero-button">
+                    <a href="#" class="btn-primary">Bắt Đầu Học</a>
+                    <a href="#" class="btn-secondary">Liên hệ</a>
+                </div>
+            </div>
+            <!-- Phần ảnh -->
+             <div class="hero-img">
+                <img src="images/html.jpg" alt="HTML" class="slide active"></a>
+                <img src="images/css.jpg" alt="CSS" class="slide">
+                <img src="images/jvs.jpg" alt="JAVASCRIPT" class="slide">
+                <img src="images/bts.jpg" alt="BOOTSRAP" class="slide">
+                <img src="images/cpp.jpg" alt="C++" class="slide">
+             </div>
+         </div>
+    </section>
+    <section class="partner">
+        <div class="logo">
+            <a href="https://github.com/"><img src="images/github.png" alt="logo github"/></a>
+            <a href="https://leetcode.com/"><img src="images/leetcode.png" alt="logo leetcode"></a>
+            <a href="https://codeforces.com/"><img src="images/codeforce.png" alt="logo codeforce"></a>
+            <a href="https://www.hackerrank.com/"><img src="images/hackerank.png" alt="logo hackerrank"></a>
+            <a href="https://www.w3schools.com/"><img src="images/w3.png" alt="logo w3bschool"></a>
+        </div>
+    </section>
+    <script>
+    const slides = document.querySelectorAll('.hero-img img');
+    let currentSlide = 0;
+    function nextSlide() {
+        slides[currentSlide].classList.remove('active');
+        currentSlide = (currentSlide + 1) % slides.length;
+        slides[currentSlide].classList.add('active');
+    }
+    setInterval(nextSlide, 3000);
+</script>
+<!-- Buổi 2 -->
+ <section class="stats">
+    <div class="stats-containers">
+        <div class="stat-box">
+            <h2>2K+</h2>
+            <p>Không Gian Code</p>
+        </div>
+        <div class="stat-box">
+            <h2>2K+</h2>
+            <p>Người Truy Cập Hàng Tháng</p>
+        </div>
+        <div class="stat-box">
+            <h2>1+</h2>
+            <p>Năm Kinh Nghiệm Trong Học Code</p>
+        </div>
+    </div>
+ </section>
+ <script>
+    document.addEventListener("DOMContentLoaded", function(){
+     const statBox=document.querySelectorAll('.stat-box');
+     const observer=new IntersectionObserver((entries,observer)=>{
+        entries.forEach(entry=>{
+            if(entry.isIntersecting){
+                entry.target.classList.add('show');
+                observer.unobserve(entry.target);
+            }
+        });
+     },{
+        threshold:0.2
+     });
+     statBox.forEach(box=>{
+        observer.observe(box);
+     })
+    });
+ </script>
+ <section class="format-s">
+    <div class="format-head">
+        <h2>Tìm ra <pan>cách học phù hợp với định hướng của bạn</pan></h2>
+        <p>F4F sẽ đưa ra nhiều cách học giúp cải thiện kỹ năng lập trình của bạn. Hãy chọn một trong những định hướng phù hợp nhất với bạn</p>
+    </div>
+    <div class="format-grid">
+          <div class="format-card">
+        <div class="card-top">
+            <div class="card-icon">📖</div>
+            <h3>Các Khóa học đơn lẻ</h3>
+            <p>Học một kỹ năng mới bất cứ đâu, và bất cứ lúc nào bạn muốn</p>
+        </div>
+        <div class="card-bottom">
+            <ul>
+                <li>⏱️2-6 Tuần</li>
+                <li>📜Nhận chứng chỉ được xác nhận bới F4F</li>
+                <li>📈Nâng cao tư duy lập trình</li>
+            </ul>
+            <a href="#" class="card-btn">Bắt Đầu Học</a>
+          </div>
+        </div>
+    <div class="format-card">
+        <div class="card-top">
+            <div class="card-icon">💻</div>
+            <h3>Các Chương Trình Cấp Chứng Chỉ</h3>
+            <p>Kết Hợp Nhiều Khóa Học Thành Một Thành Một Chương Trình Toàn Diện</p>
+        </div>
+        <div class="bottom">
+            <ul>
+                <li>⏱️8-12 Tuần</li>
+                <li>📜Nhận Được Nhiều Chứng Chỉ</li>
+                <li>📈Nâng Cao Kỹ Năng Ở Một Cấp Độ Chuyên Sâu</li>
+            </ul>
+            <a href="#" class="card-btn">Bắt Đầu Học</a>
+        </div>
+    </div>
+    <div class="format-card highlight">
+        <div class="card-top">
+            <div class="card-icon">🌐</div>
+            <h3>Đào Tạo Dành Cho Chuyên Gia</h3>
+            <p>Nâng Cao Chuyên Môn Của Bạn Với Các Khóa Học Do Các Chuyên Gia Giảng Dạy</p>
+        </div>
+        <div class="card-bottom">
+             <ul>
+                <li>⏱️6-20+ Tuần</li>
+                <li>📜Nhận Chứng Chỉ</li>
+                <li>📈Phát Triển Các Kỹ Năng Quan Trọng Trong Sự Nghiệp</li>
+            </ul>
+             <a href="#" class="card-btn">Bắt Đầu Học</a>
+             </div>
+          </div>
+        </div>
+ </section>
+ <script src="javascript.js"></script>
+</body>
+</html>
