@@ -1,9 +1,647 @@
 @import "tailwindcss";
+body{
+    background-color:#ffffff;
+  }
+  #menu li{
+    display: inline;
+    letter-spacing: auto;
+  }
+  #heading h1, p{
+      display: flex;
+      justify-content: space-between;
+      gap: 50px;    
+  }
+  a.logo{
+    display: flex;
+    align-items: center;
+    gap:12px;
+    text-decoration: none;
+  }
+  .log-img{
+    width:50px;
+    height: auto;
+  }
+  .logo-text{
+    font-size: 24px;
+    font-weight: bold;
+    color: #59d652;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+  }
+  .navbar{
+    display: flex;
+    align-items: center;
+    justify-content:flex-start ;
+    width: 100%;
+    gap:50px;
+    padding: 10px 30px;
+    box-sizing: border-box;
+  }
+  #menu ul{
+        display: flex;
+        list-style: none;
+        gap: 20px;
+        margin:0;
+        padding:0;
+  }
+  #menu ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+  }
+  #menu ul li a:hover{
+    color: #10b981;
+  }
+  .nav-action{
+    display: flex;
+    align-items: center;
+    gap:20px;
+    margin-left: auto ;
+  }
+  .nav-action a{
+    display: flex;
+    transition: trasform 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+  }
+  .nav-action a:hover{
+    transform: translateY(-5px);
+  }
+  .nav-link{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+  }
+  .nav-link:hover{
+    color:#10b981;
+  }
+  .btn-signin{
+    background-color: #59d652;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.2s;
+  }
+  .hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+    gap: 40px;
+    background-color: #000000;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.08);
+  }
+  .hero-content{
+    max-width: 550px;
+  }
+  .hero-content h1{
+    font-size: 60px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height:1.2;
+    margin-bottom:20px;
+  }
+  .hero-content p{
+    font-size: 30px;
+    color: #9ca3af;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+  .hero-button{
+    display: flex;
+    gap:15px;
+  }
+  .btn-primary{
+    background-color: #28b965;
+    color:#ffffff;
+    border:1px solid #28b965;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .btn-secondary{
+    text-decoration: none;
+    background-color: rgba(16,185,129,0.15);
+    color: #ffffff;
+    padding: 12px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    transition: background-color 0.2s;
+  }
+  .btn-primary, .btn-secondary{
+    transition: transform 0.3s ease, box-shadow 0,3s ease;
+    display: inline-block;
+  }
+  .btn-primary:hover, .btn-secondary:hover{
+    transform: translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+    filter: brightness(2.0);
+  }
+  #menu ul li a{
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    display: inline-block;
+    text-decoration: none;
+    color:#ffffff;
+    padding: 5px;
+  }
+  #menu ul li a:hover{
+    transform: translateY(-5px);
+    color:#10b981;
+  }
+  .hero-img{
+    position: relative;
+    width:500px;
+    height:350px;
+    box-shadow: 0 15px 30px rgba(16,185,129,0.6);
+    border-radius: 16px;
+  }
+  .hero-img img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    border-radius: 16px;
+  }
+  .hero-img img.active{
+    opacity:1;
+  }
+  .hero-button{
+    display: flex;
+    gap: 0;
+  }
+  @media(max-width:768px){
+  .hero-section{
+    flex-direction: column;
+    text-align: center;
+    padding:40px 20px;
+  }
+  .hero-content{
+    max-width: 100%;
+  }
+  .hero-content h1{
+    font-size: 36px;
+  }
+  .hero-button{
+    justify-content: center;
+  }
+  .hero-img{
+    width:100%;
+    height:250px;
+    margin-top:30px;
+  }
+  }
+  html body{
+    height: 100%;
+  margin:0;
+  background-color: #111111;
+  color: #ffffff;
+  }
+  .partner{
+    background-color: #000000;
+    padding: 50px 8%;
+  }
+  .logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .logo img{
+    height: 100px;
+    object-fit: contain;
+    opacity:1;
+    margin:10px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+  }
+  .logo img:hover{  
+    transform: translateY(-10px);
+    box-shadow: 0px 15px 20px rgba(0,0,0,0.4);
+    filter: brightness(0.8) sepia(1) saturate(5) hue-rotate(100deg);
+  }
+  .stats{
+    background-color: #000000;
+    padding: 80px 8%;
+    border-top: 1px solid #222222;
+    border-bottom: 1px solid #222222;
+  }
+  .stats-containers{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .stat-box{
+    text-align: center;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .stat-box.show{
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .stat-box h2{
+    font-size: 48px;
+    font-weight: 800;
+    color: #10b981;
+    margin-bottom: 10px;
+  }
+  .stat-box p{
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 500;
+  }
+  .format-s{
+    background-color: #000000;
+    padding: 80px 8%;
+    color: #ffffff;
+  }
+  .format-head{
+    text-align: center;
+    margin-bottom: 50px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .format-head h2{
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    font-style: italic;
+  }
+  .format-head h2{
+    color: #ffffff;
+  }
+  .format-head p{
+    font-size: 16px;
+    color: #9ca3af;
+  }
+  .format-grid{
+    display: flex;
+    justify-content: space-between;
+    gap:20px;
+    flex-wrap: nowrap;
+    width: 100%;
+  }
+  .format-card{
+    background-color: #95a5a6;
+    color:#ffffff;
+    flex: 1;
+    width: calc(33.333%-20px);
+    min-width: 250px;
+    border-radius: 16px;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(16,185,129,0.6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  /* Khối chứa danh sách các thẻ card */
+.format-grid {
+  display: flex;
+  flex-wrap: wrap;             /* Tự động xuống dòng khi thiếu không gian */
+  justify-content: center;     /* Căn giữa các card */
+  gap: 20px;                   /* Khoảng cách giữa các card */
+  width: 100%;
+  max-width: 1200px;           /* Giới hạn độ rộng tối đa trên Desktop */
+  margin: 0 auto;              /* Căn giữa khối grid */
+  padding: 0 15px;             /* Cách lề 2 bên màn hình mobile */
+  box-sizing: border-box;
+}
 
-@theme {
-    --color-brand-600: #000000;
-    --color-ink: #efecea;
-    --font-display: "Arial",sans-serif;
-    --font-body: "Arial",sans-serif;
-    --radius-card: 0.875rem;
+/* Từng thẻ card lẻ */
+.format-card {
+  width: 100%;                 /* Chiếm full chiều rộng trên mobile */
+  max-width: 350px;            /* Chiều rộng tối đa của 1 card */
+  box-sizing: border-box;
+}
+
+/* Thêm vào để chặn toàn bộ trang web bị trượt ngang */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+/* Khối chứa logo đối tác */
+.partner {
+  background-color: #000000;
+  padding: 20px 2%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Căn đều khoảng cách giữa các logo */
+  flex-wrap: nowrap;              /* BẮT BUỘC: Không cho phép xuống hàng */
+  gap: 10px;                       /* Khoảng cách nhỏ giữa các logo */
+  width: 100%;
+}
+
+/* Các thẻ <a> chứa ảnh */
+.logo a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;                        /* Chia đều không gian cho các logo */
+  min-width: 0;                   /* Cho phép co nhỏ tối đa trên mobile */
+}
+
+/* Tùy chỉnh kích thước ảnh logo */
+.logo img {
+  width: 100%;                    /* Tự động co dãn theo thẻ chứa */
+  max-width: 120px;               /* Kích thước tối đa trên máy tính */
+  height: auto;                   /* Giữ đúng tỉ lệ ảnh */
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+/* Tùy chỉnh riêng cho màn hình nhỏ */
+@media (max-width: 768px) {
+  .logo {
+    gap: 5px;                     /* Thu hẹp khoảng cách trên điện thoại */
+  }
+  
+  .logo img {
+    max-width: 60px;              /* Giới hạn kích thước logo nhỏ lại trên mobile */
+  }
+}
+  .format-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(16,185,129,0.6);
+  }
+  .format-card.highlight{
+    background-color: #95a5a6;
+    color: #ffffff;
+  }
+  .format-card.highlight p{
+    color: #4b5563;
+  }
+  .card-icon{
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+  .format-card h3{
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+  .format-card p{
+    font-size: 14px;
+    color: #4b5563;
+    margin-bottom: 25px;
+    line-height: 1.5;
+  }
+  .format-card ul{
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: 20px;
+  }
+  .format-card.highlight ul{
+    border-top: 1px solid rgba(255,255,255,0.3);
+  }
+  .format-card ul li{
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .card-btn{
+    display: block;
+    text-align: center;
+    background-color: #002114;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+  }
+  .card-btn:hover{
+    background-color: #10b981;
+    color:#000000;
+  }
+/* Thêm vào file input.css */
+html {
+    scroll-behavior: smooth;
+  }
+  /* Cau hinh mobile */
+  /* Ẩn menu mobile mặc định */
+#nav-mobile.hidden {
+  display: none;
+}
+
+/* Định hình menu dạng overlay/dropdown trên mobile */
+@media (max-width: 768px) {
+  #nav-mobile {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #000000;
+    flex-direction: column;
+  }
+}
+/*test menu voi js */
+/* 1. MẶC ĐỊNH CHO MÀN HÌNH LỚN (DESKTOP) */
+
+/* Hidden nút hamburger trên máy tính */
+.hamburger-btn {
+  display: none; 
+}
+
+/* Hiển thị thanh menu nằm ngang bình thường */
+.nav-container {
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-container #menu ul {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  list-style: none;
+}
+/* Kiểu dáng cơ bản của nút */
+.hamburger-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #ffffff;
+  font-size: 26px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 1;
+  /* Hiệu ứng chuyển cảnh mượt mà */
+  transition: all 0.3s ease;
+}
+/* ==========================================
+   1. CSS CHO DESKTOP (Màn hình lớn)
+   ========================================== */
+
+/* Mặc định ẩn nút hamburger trên máy tính */
+.hamburger-btn {
+  display: none;
+}
+
+/* Menu hiển thị dạng hàng ngang bình thường */
+.nav-container {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.nav-container #menu ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-action {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+/* Khối bên phải Header */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Nút Sign In luôn hiển thị ở tất cả màn hình */
+.btn-signin {
+  display: inline-block;
+  padding: 8px 18px;
+  background-color: #22c55e; /* Màu xanh lá */
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* 1. MẪU CHO DESKTOP (Màn hình > 768px) */
+@media (min-width: 769px) {
+  /* Ẩn nút Hamburger trên Desktop */
+  .hamburger-btn {
+    display: none;
+  }
+}
+
+/* 2. MẪU CHO MOBILE (Màn hình <= 768px) */
+@media (max-width: 768px) {
+  /* Hiện nút Hamburger trên Mobile */
+  .hamburger-btn {
+    display: block;
+  }
+}
+
+/* Tùy chỉnh trên Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .header-right .btn-signin {
+    display: inline-block; /* Hiện nút Sign In ra bên ngoài Header */
+    padding: 6px 16px;
+    font-size: 14px;
+  }
+
+  .nav-action .btn-signin {
+    display: none; /* Ẩn nút Sign In bên trong menu xổ xuống */
+  }
+}
+@media (max-width: 768px) {
+  /* Hiện nút hamburger trên điện thoại */
+  .hamburger-btn {
+    display: block;
+  }
+
+  /* Định cấu trúc menu xổ xuống */
+  .nav-container {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(10,10,10,0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 9999;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    gap: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.8);
+  }
+  .nav-container #menu ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    gap: 15px;
+  }
+  .nav-action {
+    margin-left: 0 !important; /* Xóa căn lề phải từ Desktop */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+  }
+  /* Khi menu có class hidden thì BẮT BUỘC ẩn đi */
+  .nav-container.hidden {
+    display: none !important;
+  }
+}
+/* Hiệu ứng khi rê chuột (HOVER) */
+.hamburger-btn:hover {
+  color: #22c55e; /* Đổi màu biểu tượng sang xanh lá */
+  background-color: rgba(34, 197, 94, 0.1); /* Nền xanh lá nhạt trong suốt */
+  border-color: rgba(34, 197, 94, 0.3); /* Viền màu xanh */
+  /* Hiệu ứng phát sáng (Glow effect) */
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.6);
+  transform: scale(1.05); /* Phóng to nhẹ nút */
+}
+
+/* Áp dụng cho Desktop */
+.nav-container {
+  display: flex !important;
+  align-items: center;
+  flex: 1; /* Để container chiếm toàn bộ khoảng trống còn lại của navbar */
+}
+
+/* Đẩy cụm nav-action sang góc phải cùng */
+.nav-action {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+header, .navbar {
+  position: relative; /* Giúp menu mobile định vị chính xác theo header */
+  z-index: 1000;
 }

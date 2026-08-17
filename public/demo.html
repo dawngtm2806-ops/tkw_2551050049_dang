@@ -2,36 +2,53 @@
 <html lanh="vi">
     <head>>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" type="text/css" href="output.css">
         <title>Khóa Học</title>
     </head>
     <body>
      <canvas id="canvas" style="position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999;"></canvas>
-    <!-- Buổi 1 -->
-    <header class="navbar">
         <!-- Phần logo -->
-    <div id="logo">
-        <a href="#" class="logo">
-            <img src="images/logo.png" alt="logo Web" class="logo-img" width="50px"/>
-            <span class="logo-text">First For Future</span>
-        </a>
-    </div>
-    <!-- Phần menu các ngôn ngữ trong web -->
-    <div id="menu">
-<ul>
-    <li><a href="#">HTML</a></li>
-    <li><a href="#">CSS</a></li>
-    <li><a href="#">BOOTSTRAP</a></li>
-    <li><a href="#">JAVASCRIPT</a></li>
-    <li><a href="#">C++</a></li>
-</ul>
-    </div>
-   
-    <div class="nav-action">
+        <header class="navbar">
+            <!-- 1. Logo -->
+            <div id="logo">
+              <a href="#" class="logo">
+                <img src="images/logo.png" alt="logo Web" class="logo-img" width="50px">
+                <span class="logo-text">First For Future</span>
+              </a>
+            </div>
+          
+            <!-- 2. Menu chính (Desktop) -->
+            <nav id="nav-mobile" class="nav-container hidden">
+              <div id="menu">
+                <ul>
+                  <li><a href="#">HTML</a></li>
+                  <li><a href="#">CSS</a></li>
+                  <li><a href="#">BOOTSTRAP</a></li>
+                  <li><a href="#">JAVASCRIPT</a></li>
+                  <li><a href="#">C++</a></li>
+                </ul>
+              </div>
+          
+              <!-- Nút Spaces & Practice nằm TRƯỚC, Sign In nằm SAU CÙNG bên phải -->
+              <div class="nav-action">
+                <a href="https://onecompiler.com/" class="nav-link">Spaces</a>
+                <a href="https://leetcode.com/" class="nav-link">Practice</a>
+                <a href="signin.html" class="btn-signin desktop-signin">Sign In</a>
+              </div>
+            </nav>
+          
+            <!-- 3. Cụm góc phải riêng cho Mobile -->
+            <div class="header-right">
+              <a href="signin.html" class="btn-signin mobile-signin">Sign In</a>
+              <button class="hamburger-btn" aria-controls="nav-mobile">☰</button>
+            </div>
+          </header>
+     <div class="nav-action">
         <a href="https://onecompiler.com/" class="nav-link">Spaces</a>
         <a href="https://leetcode.com/" class="nav-link">Practice</a>
-        <a href="signin.html" class="btn-signin">Sign In</a>
       </div>
+    </nav>
     </header>
     <section class="hero-section">
         <!-- Phần nội dung tiêu đề chính của trang web, phía bên trái -->
@@ -39,7 +56,7 @@
                 <h1>LEARN TO CODE</h1>
                 <p>Chúng tôi sẽ giúp bạn nắm vững kiến thức nền tảng cho các ngôn ngữ lập trình tại trang web</p>
                 <div class="hero-button">
-                    <a href="#" class="btn-primary">Bắt Đầu Học</a>
+                    <a href="#start" class="btn-primary">Bắt Đầu Học</a>
                     <a href="#" class="btn-secondary">Liên hệ</a>
                 </div>
             </div>
@@ -108,7 +125,7 @@
  </script>
  <script src="javascript.js"></script>
       <!-- Buổi 2 -->
- <section class="format-s">
+ <section class="format-s" id="start">
     <div class="format-head">
         <h2>Tìm ra <pan>cách học phù hợp với định hướng của bạn</pan></h2>
         <p>F4F sẽ đưa ra nhiều cách học giúp cải thiện kỹ năng lập trình của bạn. Hãy chọn một trong những định hướng phù hợp nhất với bạn</p>
@@ -161,5 +178,12 @@
           </div>
         </div>
     </section>
+    <script type="module">
+        import { initNav } from '../data/nav.js';
+        
+        document.addEventListener('DOMContentLoaded', () => {
+          initNav();
+        });
+      </script>
     </body>
 </html>
