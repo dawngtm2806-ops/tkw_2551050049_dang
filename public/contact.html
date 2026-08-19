@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên Hệ - F4F Academy</title>
+  <link rel="stylesheet" href="output.css">
+</head>
+<body class="min-h-screen flex flex-col justify-between">
+
+  <!-- Header Section -->
+  <header class="py-4 border-b border-slate-700/30">
+    <!-- Cập nhật đoạn Logo trong Header -->
+
+    <div class="c-container flex justify-between items-center">
+        <a href="home.html" class="brand-logo-text">
+        F4F ACADEMY
+        </a>
+   <nav class="space-x-4 flex items-center">
+  <a href="pricing.html" class="btn-signin">Bảng Giá</a>
+  <a href="contact.html" class="btn-signin">Liên Hệ</a>
+  
+  <button type="button" class="theme-toggle c-btn-secondary !w-auto !py-1 !px-3 text-xs" aria-label="Toggle theme">
+    <span>☀</span>
+  </button>
+</nav>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contact Form Section -->
+  <main class="py-12">
+    <div class="c-container max-w-xl">
+      <div class="c-card">
+        <h2 class="c-heading mb-6">Gửi Yêu Cầu Tư Vấn</h2>
+        
+        <form action="#" method="POST" class="space-y-5">
+          <!-- Field 1: Họ tên -->
+          <div>
+            <label for="fullname" class="c-label">Họ và Tên <span class="text-red-500">*</span></label>
+            <input type="text" id="fullname" name="fullname" class="c-input" required tabindex="1" placeholder="Ví dụ: Nguyễn Văn A">
+          </div>
+
+          <!-- Field 2: Email -->
+          <div>
+            <label for="email" class="c-label">Địa chỉ Email <span class="text-red-500">*</span></label>
+            <input type="email" id="email" name="email" class="c-input" required tabindex="2" placeholder="name@example.com">
+          </div>
+
+          <!-- Field 3: Khóa học quan tâm -->
+          <div>
+            <label for="course" class="c-label">Khóa học quan tâm</label>
+            <select id="course" name="course" class="c-input" tabindex="3">
+              <option value="single">Khóa Học Đơn Lẻ</option>
+              <option value="certificate">Chương Trình Cấp Chứng Chỉ</option>
+              <option value="expert">Đào Tạo Chuyên Gia</option>
+            </select>
+          </div>
+
+          <!-- Field 4: Lời nhắn -->
+          <div>
+            <label for="message" class="c-label">Nội dung câu hỏi <span class="text-red-500">*</span></label>
+            <textarea id="message" name="message" rows="4" class="c-input" required tabindex="4" placeholder="Nhập câu hỏi của bạn tại đây..."></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="c-btn-primary cursor-pointer" tabindex="5">
+            Gửi Liên Hệ
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-6 border-t border-slate-700/30 text-center text-xs text-slate-500">
+    © 2026 F4F Academy. All rights reserved.
+  </footer>
+ <script type="module">
+  import { initNav } from '../js/Nav.js';
+  import { initTheme } from '../js/Theme.js';
+  import { initCertificateModal } from '../js/Certificate.js';
+  initNav();
+  initTheme();
+  initCertificateModal();
+</script>
+</body>
+</html>
