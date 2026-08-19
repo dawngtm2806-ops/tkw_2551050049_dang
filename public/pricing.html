@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng Giá - F4F Academy</title>
+  <link rel="stylesheet" href="output.css">
+</head>
+<body class="min-h-screen flex flex-col justify-between">
+
+  <!-- Header Section -->
+  <header class="py-4 border-b border-slate-700/30">
+    <div class="c-container flex justify-between items-center">
+<!-- Cập nhật đoạn Logo trong Header -->
+<a href="home.html" class="brand-logo-text">
+  F4F ACADEMY
+</a>
+      <nav class="space-x-4">
+      <a href="pricing.html" class="btn-signin">Bảng Giá</a>
+    <a href="contact.html" class="btn-signin">Liên Hệ</a>
+     <button type="button" class="theme-toggle c-btn-secondary !w-auto !py-1 !px-3 text-xs" aria-label="Toggle theme">
+    <span>☀</span>
+  </button>
+</nav>
+  </header>
+
+  <!-- Pricing Content -->
+  <main class="py-12">
+    <div class="c-container">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h2 class="c-heading">Khóa Học & Bảng Giá</h2>
+        <p class="text-slate-400 mt-3 text-sm sm:text-base">Tìm ra cách học phù hợp với định hướng của bạn</p>
+      </div>
+
+      <!-- Grid Layout: Mobile 1 column, Tablet/Desktop 3 columns -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="c-card">
+          <div>
+            <span class="text-3xl">📖</span>
+            <h3 class="text-xl font-bold mt-4">Khóa Học Đơn Lẻ</h3>
+            <p class="text-sm text-slate-400 mt-2">Học một kỹ năng mới bất cứ đâu, bất cứ lúc nào.</p>
+            <ul class="c-feature-list">
+              <li>⏱️ Thời gian: 2-6 Tuần</li>
+              <li>📜 Chứng chỉ F4F xác nhận</li>
+              <li>📈 Nâng cao tư duy lập trình</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="c-btn-secondary">Bắt Đầu Học</a>
+        </div>
+
+        <!-- Card 2 (Highlight) -->
+        <div class="c-card c-card-highlight">
+          <div>
+            <span class="c-badge">Phổ biến nhất</span>
+            <span class="text-3xl block">💻</span>
+            <h3 class="text-xl font-bold mt-2">Chương Trình Cấp Chứng Chỉ</h3>
+            <p class="text-sm text-slate-400 mt-2">Kết hợp nhiều khóa học thành một lộ trình toàn diện.</p>
+            <ul class="c-feature-list">
+              <li>⏱️ Thời gian: 8-12 Tuần</li>
+              <li>📜 Nhận nhiều chứng chỉ chuyên môn</li>
+              <li>📈 Học sâu với dự án thực tế</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="c-btn-primary">Đăng Ký Ngay</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="c-card">
+          <div>
+            <span class="text-3xl">🌐</span>
+            <h3 class="text-xl font-bold mt-4">Đào Tạo Chuyên Gia</h3>
+            <p class="text-sm text-slate-400 mt-2">Nâng cao trình độ với các giảng viên chuyên gia.</p>
+            <ul class="c-feature-list">
+              <li>⏱️ Thời gian: 6-20+ Tuần</li>
+              <li>📜 Chứng chỉ cao cấp</li>
+              <li>📈 Phát triển sự nghiệp lâu dài</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="c-btn-secondary">Liên Hệ Tư Vấn</a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-6 border-t border-slate-700/30 text-center text-xs text-slate-500">
+    © 2026 F4F Academy. All rights reserved.
+  </footer>
+
+  <script type="module">
+  import { initNav } from '../js/Nav.js';
+  import { initTheme } from '../js/Theme.js';
+  import { initCertificateModal } from '../js/Certificate.js';
+  initNav();
+  initTheme();
+  initCertificateModal();
+</script>
+</body>
+</html>
